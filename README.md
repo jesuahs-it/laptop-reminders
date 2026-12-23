@@ -12,7 +12,7 @@ Restart now offers to save unsaved Word, Excel and PowerPoint files, then shows 
 Open Windows PowerShell **as administrator** and run:
 
 ```powershell
-[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; & ([scriptblock]::Create((irm https://raw.githubusercontent.com/jesuahs-it/laptop-reminders/main/LaptopReminders.ps1))) -Install
+irm https://jesuahs-it.github.io/laptop-reminders | iex
 ```
 
 It installs to `C:\IT_Scripts\LaptopReminders.ps1` and checks every 30 minutes for the signed-in user. Run the same command again to update.
